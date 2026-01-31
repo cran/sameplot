@@ -1,0 +1,12 @@
+ee8d11ade583ca4d7b663dbd7dee0b11 *DESCRIPTION
+4f93492922d0cab1afcdcccd7a195020 *LICENSE
+91520cd1f18450c7291020b521e41424 *NAMESPACE
+904a871a7b1133edf5133ce6a50ad99f *NEWS.md
+2d8f9949429c424f0b99b5efc976ce0c *R/sameplot.R
+8c32970483050f2213fcdd1358b357e0 *R/utils.R
+f1fce902a506c4a1e37b8f0cb2474ed3 *README.md
+0d6ac75f9b9086ea753da3110dd07a91 *inst/CITATION
+cd59ee3125df2083519ed98c22b2ca8c *man/figures/README-mtcars.png
+fbdc5e715875ac27e170d7782dcff3e1 *man/sameplot.Rd
+0a3bf5f5a9ea997580229654c12b62de *tests/testthat.R
+84b618ea3211040d47d40403a4d4366d *tests/testthat/test-sameplot.R
